@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul>
+      <li>html</li>
+      <li>css</li>
+      <li>js</li>
+    </ul>
+    <ol type="i">
+      <li>html</li>
+      <li>css</li>
+      <li>js</li>
+    </ol>
+    <dl>
+      <dt>html</dt>
+      <dd>kj</dd>
+      <dt>css</dt>
+      <dt>js</dt>
+    </dl>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>html</th>
+          <th>css</th>
+          <th>js</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>html</td>
+          <td>css</td>
+          <td>js</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">css</td>
+          <td>js</td>
+        </tr>
+      </tfoot>
+    </table>
+    <form>
+      <div class="email">
+        <label>email </label>
+        <input
+          type="email"
+          placeholder="@GMAIL.com"
+          value="@GMAIL.com"
+          autofocus
+          required
+        />
+      </div>
+      <div>
+        <input type="color" required />
+      </div>
+      <div>
+        <label>password</label>
+        <input
+          type="password"
+          required
+          minlength="10"
+          maxlength="15"
+          placeholder="password"
+        />
+      </div>
+      <button type="submit">log in</button>
+
+      <input type="range" min="10" max="100" step="20" value="0" />
+      <br />
+
+      <input type="number" min="10" max="100" step="20" value="0" />
+      <label for="html">html</label>
+      <input type="radio" id="html" name="lang" value="html" />
+      <br />
+      <label>css</label>
+      <input type="radio" name="lang" value="css"">
+      <label for="game"> </label>
+      <br />
+      <select name="game" id="game">
+        <optgroup label="story">
+          <option value="1">gta v</option>
+          <option value="2">rdr</option>
+          <option value="3">rdr2</option>
+        </optgroup>
+        <optgroup label="action">
+          <option value="4" selected>gta v</option>
+          <option value="5">rdr</option>
+          <option value="6">rdr2</option>
+        </optgroup>
+      </select>
+      <br />
+      <input list="programming" name="prog" />
+      <datalist id="programming">
+        <option value="ph"></option>
+        <option value="hh"></option>
+      </datalist>
+    </form>
+  </body>
+</html>
